@@ -1,0 +1,1 @@
+This is a simple dice roller project. I got this from BroCode as I was learning Web Development.
